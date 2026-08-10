@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="tl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Epekto ng Social Media sa Kabataan</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #faf7ff;
+    color: #333;
+}
+
+
+/* NAVIGATION */
+
+nav {
+    background: linear-gradient(90deg, #6a4c93, #9b5de5, #00b4d8);
+    padding: 18px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 0 20px #9b5de5;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-shadow: 0 0 10px white;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffff00;
+    text-shadow: 0 0 10px #ffff00;
+}
+
+
+/* HOME */
+
+.home {
+    min-height: 570px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #cdb4db,
+        #ffc8dd,
+        #bde0fe
+    );
+}
+
+.home-content {
+    max-width: 850px;
+}
+
+.home h1 {
+    font-size: 50px;
+    color: #4a2875;
+    text-shadow: 0 0 12px white;
+}
+
+.home p {
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 30px;
+    background: linear-gradient(90deg, #6a4c93, #9b5de5);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    box-shadow: 0 0 18px #9b5de5;
+}
+
+.button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 30px #00b4d8;
+}
+
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 70px 20px;
+}
+
+.title {
+    text-align: center;
+    color: #6a4c93;
+    font-size: 34px;
+    margin-bottom: 35px;
+    text-shadow: 0 0 8px #cdb4db;
+}
+
+.content {
+    max-width: 850px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* SOCIAL MEDIA */
+
+.about {
+    background-color: #ffffff;
+}
+
+
+/* CARDS */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 260px;
+    min-height: 220px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.good {
+    box-shadow: 0 0 18px #80ed99;
+}
+
+.bad {
+    box-shadow: 0 0 18px #ff8fab;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h3 {
+    color: #6a4c93;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+
+/* HINDI MABUTING EPEKTO */
+
+.epekto {
+    background: linear-gradient(
+        135deg,
+        #e0c3fc,
+        #ffc8dd,
+        #cdeffd
+    );
+}
+
+.effect-box {
+    max-width: 850px;
+    margin: auto;
+}
+
+.effect {
+    background-color: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 15px;
+    box-shadow: 0 0 12px #cdb4db;
+    transition: 0.3s;
+}
+
+.effect:hover {
+    transform: translateX(8px);
+    box-shadow: 0 0 25px #9b5de5;
+}
+
+.effect h3 {
+    color: #6a4c93;
+}
+
+
+/* TIPS */
+
+.tips {
+    background: linear-gradient(
+        135deg,
+        #caf0f8,
+        #d8f3dc,
+        #fff1b6
+    );
+}
+
+.tip {
+    max-width: 800px;
+    margin: 15px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 0 12px #90dbf4;
+}
+
+.tip:hover {
+    box-shadow: 0 0 25px #00b4d8;
+}
+
+
+/* TUNGKOL */
+
+.tungkol {
+    background-color: #f4eaff;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: linear-gradient(
+        90deg,
+        #6a4c93,
+        #9b5de5,
+        #00b4d8
+    );
+    color: white;
+    text-align: center;
+    padding: 30px;
+    box-shadow: 0 0 20px #6a4c93;
+}
+
+
+/* PHONE */
+
+@media (max-width: 750px) {
+
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .home h1 {
+        font-size: 36px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<!-- NAVIGATION -->
+
+<nav>
+
+<div class="logo">
+SocialKabataan
+</div>
+
+<div>
+
+<a href="#home">Home</a>
+<a href="#about">Social Media</a>
+<a href="#mabuti">Mabuting Epekto</a>
+<a href="#masama">Hindi Mabuting Epekto</a>
+<a href="#tips">Tips</a>
+<a href="#tungkol">Tungkol</a>
+
+</div>
+
+</nav>
+
+
+<!-- HOME -->
+
+<section class="home" id="home">
+
+<div class="home-content">
+
+<h1>
+Epekto ng Social Media sa Kabataan
+</h1>
+
+<p>
+Halos araw-araw gumagamit ng social media ang
+maraming kabataan. Nakakatulong ito sa pakikipag-usap,
+pag-aaral, at pagkuha ng impormasyon, pero may mga
+hindi rin magandang epekto kapag sobra ang paggamit.
+</p>
+
+<a href="#about" class="button">
+Alamin Pa
+</a>
+
+</div>
+
+</section>
+
+
+<!-- SOCIAL MEDIA -->
+
+<section class="about" id="about">
+
+<h2 class="title">
+Ano ba ang Social Media?
+</h2>
+
+<div class="content">
+
+<p>
+Ang social media ay mga online platform kung saan
+puwedeng makipag-usap, mag-share ng pictures at videos,
+maghanap ng impormasyon, at makipag-connect sa ibang tao.
+Halimbawa nito ay Facebook, TikTok, Instagram, at YouTube.
+</p>
+
+<p>
+Malaking parte na ito ng buhay ng maraming kabataan.
+Ginagamit ito para makipag-chat sa friends, manood ng
+videos, maglibang, at minsan ay para rin sa school.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- MABUTING EPEKTO -->
+
+<section id="mabuti">
+
+<h2 class="title">
+Mga Mabuting Epekto
+</h2>
+
+<div class="cards">
+
+
+<div class="card good">
+
+<h3>Pakikipag-usap</h3>
+
+<p>
+Mas madali nating nakakausap ang friends, classmates,
+at family kahit malayo sila.
+</p>
+
+</div>
+
+
+<div class="card good">
+
+<h3>Pag-aaral</h3>
+
+<p>
+Maraming educational videos at information na puwedeng
+gamitin kapag may kailangang matutunan.
+</p>
+
+</div>
+
+
+<div class="card good">
+
+<h3>Bagong Kaalaman</h3>
+
+<p>
+Puwede tayong makakita ng iba't ibang ideas, news,
+at experiences mula sa ibang tao.
+</p>
+
+</div>
+
+
+<div class="card good">
+
+<h3>Pagpapakita ng Talent</h3>
+
+<p>
+Puwede ring gamitin ang social media para ipakita
+ang skills, hobbies, at mga ginagawa natin.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- HINDI MABUTING EPEKTO -->
+
+<section class="epekto" id="masama">
+
+<h2 class="title">
+Mga Hindi Mabuting Epekto
+</h2>
+
+<div class="effect-box">
+
+
+<div class="effect">
+
+<h3>Sobrang Oras sa Social Media</h3>
+
+<p>
+Kapag sobra ang oras sa social media, puwedeng
+maubos ang oras para sa schoolwork, pahinga,
+at ibang importanteng gawain.
+</p>
+
+</div>
+
+
+<div class="effect">
+
+<h3>Distracted sa Pag-aaral</h3>
+
+<p>
+Minsan mahirap mag-focus sa schoolwork kapag
+lagi nating chine-check ang notifications o videos.
+</p>
+
+</div>
+
+
+<div class="effect">
+
+<h3>Maling Impormasyon</h3>
+
+<p>
+Hindi lahat ng nakikita online ay totoo. Kaya
+importanteng mag-check muna bago maniwala o mag-share.
+</p>
+
+</div>
+
+
+<div class="effect">
+
+<h3>Pressure</h3>
+
+<p>
+Minsan nakaka-pressure din kapag nakikita natin
+ang posts ng ibang tao at napapaisip tayo tungkol
+sa sarili nating buhay.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- TIPS -->
+
+<section class="tips" id="tips">
+
+<h2 class="title">
+Tips sa Mas Maayos na Paggamit
+</h2>
+
+
+<div class="tip">
+
+<b>Mag-set ng oras</b> para hindi puro social media
+ang inaasikaso buong araw.
+
+</div>
+
+
+<div class="tip">
+
+<b>Unahin ang schoolwork</b> bago mag-scroll o manood
+ng videos.
+
+</div>
+
+
+<div class="tip">
+
+<b>Mag-check muna</b> kung tama ang impormasyon
+bago ito i-share.
+
+</div>
+
+
+<div class="tip">
+
+<b>Ingatan ang personal information</b> at huwag basta
+magbibigay ng private details online.
+
+</div>
+
+
+<div class="tip">
+
+<b>Gamitin sa magandang paraan</b> ang social media,
+tulad ng pag-aaral, communication, at pag-share ng useful
+na information.
+
+</div>
+
+
+</section>
+
+
+<!-- TUNGKOL -->
+
+<section class="tungkol" id="tungkol">
+
+<h2 class="title">
+Tungkol sa Website
+</h2>
+
+<div class="content">
+
+<p>
+Ginawa ang website na ito para pag-usapan ang epekto
+ng social media sa mga kabataan.
+</p>
+
+<p>
+Hindi naman masama ang paggamit ng social media.
+Ang importante ay marunong tayong mag-balance at
+gamitin ito sa tamang paraan.
+</p>
+
+<p>
+Sana makatulong ang website na ito para mas maintindihan
+natin ang magandang epekto at mga possible na problema
+na puwedeng mangyari kapag sobra ang paggamit ng social media.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<p><b>SocialKabataan</b></p>
+
+<p>Gamitin nang Tama • Mag-isip Bago Mag-share</p>
+
+<p>© 2026 Student Website</p>
+
+</footer>
+
+
+</body>
+
+</html>
